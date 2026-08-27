@@ -20,4 +20,4 @@ Everything here runs on a Mac Mini that I set up and operate myself. Next.js app
 
 ## How
 
-I write very little of the code myself. I describe what I want, AI agents build it, and I've learned enough along the way to review what they do, keep it running, and fix it when it breaks. The repos are private because it's a mix of personal infrastructure and client work, but I'm happy to show any of it. [Book a call](https://arbourvilla.ie/call) or email brendan@arbourvilla.ie.
+I write 0 code myself. I describe what I want, AI agents build it, and I've learned enough along the way to review what they do, keep it running, and fix it when it breaks. The repos are private because it's a mix of personal infrastructure and client work. [Book a call](https://arbourvilla.ie/call) or email brendan@arbourvilla.ie.
